@@ -28,5 +28,21 @@ This project demonstrates practical application of software engineering, object-
 
 
 
+## **Inheritance and Polymorphism**
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/6574a6d0-3f18-4c80-9407-24fe1b342e7f" />
+
+Inheritance is an Object-Oriented Programming (OOP) mechanism in which a new class (called derived/child class) acquires the properties and behaviors (data members and methods) of an existing class (called base/parent class).
+code reusability.
+Allows extension and specialization of existing classes without modifying them.
+Supports hierarchical classification.
+
+Polymorphism is an OOP concept where a single interface (method/function/operator) can have multiple implementations or behaviors depending on the object or context.
+Allows the same method name to behave differently for different classes.
+Method Overloading (Decision made during compilation)
+Method Overriding (Decision made during execution)
+
+
+
 https://lnkd.in/p/gnGdNREw
 
