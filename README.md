@@ -19,3 +19,14 @@ This project demonstrates practical application of software engineering, object-
 
 ## **Technologies Used**
 
+<p align="center">
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/c757b903-8715-46a9-84e2-cc1b9487ddb2" />
+<img width="250" height="150" alt="image" src="https://github.com/user-attachments/assets/d05337cd-6445-4eaf-adf4-afa7e5093536" />
+<img width="200" height="112" alt="image" src="https://github.com/user-attachments/assets/86ed9390-0db5-4536-acc9-2684acfc5ac0" />
+<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b0c4943d-f8d3-4572-a6d6-f3206d63a338" />
+</p>
+
+
+
+https://lnkd.in/p/gnGdNREw
+
